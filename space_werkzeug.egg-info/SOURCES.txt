@@ -1,0 +1,5 @@
+setup.py
+space_werkzeug.egg-info/PKG-INFO
+space_werkzeug.egg-info/SOURCES.txt
+space_werkzeug.egg-info/dependency_links.txt
+space_werkzeug.egg-info/top_level.txt

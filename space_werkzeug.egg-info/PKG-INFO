@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: space_werkzeug
+Version: 0.1.0
+Summary: Dein Werkzeug-Paket für Python
+Author: Horizon-Research-UG
+Requires-Python: >=3.6
+Dynamic: author
+Dynamic: requires-python
+Dynamic: summary
